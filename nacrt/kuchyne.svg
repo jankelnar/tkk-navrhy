@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="902" viewBox="0 0 1200 902">
+  <title>Kresba kuchyně podle fotografie z Novohradských hor</title>
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#88a9e3" stroke-width="1" opacity=".6"/>
+    </pattern>
+    <pattern id="shade" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0v7" stroke="#446dc4" stroke-width="2.1"/>
+    </pattern>
+    <pattern id="floor" width="128" height="21" patternUnits="userSpaceOnUse">
+      <path d="M4 10Q29 5 63 10t50-3M24 13q51 12 92-1M74 3h54M0 3h19" fill="none" stroke="#6086d7" stroke-width="1.3"/>
+    </pattern>
+    <g id="knob" fill="#f3f8ff">
+      <circle r="7"/><path d="M-3 2q2 3 6 0" stroke-width="1.5"/>
+    </g>
+    <g id="bank">
+      <path d="M0 0h143v180H0zM1 34h141M0 69h142M1 103h141M0 107h143M0 73h143M0 38h143" fill="#eff5ff" fill-opacity=".72"/>
+      <path d="M5 4l134 1-1 24M5 42h134v22M4 78l136-1M4 111h135l-1 64H6" opacity=".6" stroke-width="1.3"/>
+      <use href="#knob" x="70" y="17"/><use href="#knob" x="70" y="52"/>
+      <use href="#knob" x="70" y="87"/><use href="#knob" x="70" y="125"/>
+    </g>
+    <g id="pane">
+      <path d="M0 0h106v184H0zM51 0v184M56 0v184M0 61h106m0 5H0m0 57h106m0 5H0" stroke-width="3"/>
+      <path d="M8 37 31 11M10 45l18-20m42 78 22-24M16 166l20-21M65 45l31-31M80 42l11-12m-27 143 28-33" stroke-width="1.7" opacity=".5"/>
+    </g>
+    <g id="light">
+      <path d="M0 0v67m-5 0h10v8l21 8h-52l21-8Zm-11 17q11 17 22 0" fill="#dfebff"/>
+    </g>
+    <g id="foot">
+      <path d="M0 0v-12q46-7 99 0V0" fill="url(#shade)"/>
+    </g>
+  </defs>
+  <path fill="#e6f0ff" d="M0 0h1200v902H0z"/>
+  <path fill="url(#grid)" d="M0 0h1200v902H0z"/>
+  <g fill="none" stroke="#204cba" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Strop a světla -->
+    <path d="M-8 17l211 118h31L38-14M289-12l105 150h32L354-7M572-5l22 144h35L611-5M834-9l-32 148h35L911-9M1115-8l-109 149h34l177-134" fill="url(#shade)" opacity=".72"/>
+    <path d="m99-10 135 145V90h122m70 47V92h160m43 47V93h172m51 3h154v44M1201 42l-127 94v127M31 122v290H-8m3 4h45" opacity=".55"/>
+    <use href="#light" x="604" y="111"/>
+    <path d="M187 40v69M590 138Q410 307 188 109 88 222 16 70" stroke-width="2"/>
+    <!-- Police -->
+    <path d="m145 149 119 1 31 25v191l-153-6ZM264 150l3 214" fill="#e6f0ff"/>
+    <path d="m265 155 26 21 2 187-25-2ZM146 152h115v44H146zm1 53h114v46H147zm0 54 115-1v43H147z" fill="url(#shade)"/>
+    <path d="M143 201h122m-121 54h120m-120 51h123m-124 26h122m-90-25v52m22-52v23m30-23v51m-26-101v48m1-155v51m-20 133v22h40v-22Z"/>
+    <path d="m148 309 11 18 11-18m63 1 13 17 14-17m-108 27 9 16 11-16m63 2 9 15 13-16" stroke-width="1.8"/>
+    <use href="#light" x="187" y="122"/>
+    <!-- Špaleta a dvě křídla -->
+    <path d="M341 174h304v244H341zM341 174l22 22m282-22-9 22M341 418l22-8m-23 11h309" stroke-width="2" opacity=".74"/>
+    <path d="M363 195l274 1-4 221-269-2Z" fill="#d0e3ff"/>
+    <path d="M371 201h259l-1 208-258-1ZM496 202v207m10 0V202"/>
+    <use href="#pane" x="384" y="215"/><use href="#pane" x="511" y="216"/>
+    <path d="M505 317v24" stroke-width="6"/>
+    <path d="M694 211h402l-71 28-342-2ZM691 217l376 1-42 21H683Z" fill="url(#shade)"/>
+    <path d="M705 209v-23m-11 13h23m306 11v-24m-11 14h23" stroke-width="5"/>
+    <!-- Čela, pracovní deska, dřez -->
+    <path d="m28 456 782 5-1 14-780-6zM33 469l4 181 5 24 1054 8 13-418-296-3-4 209M34 649l1063 12" fill="#e0ecff"/>
+    <path d="M32 460l777 6M37 475l2 172 31 1V475ZM209 471h7v180h-7zm147 1h8v181h-8zm145 1h8v180h-8zm145 1h8v180h-8z" fill="url(#shade)"/>
+    <path d="M506 457h181m-156-3h134m-31 6v-27h-7v12l-27-19-7 4 35 24v6m4-28 7-1" stroke-width="3.5"/>
+    <use href="#bank" transform="translate(71 471) scale(.976 1)"/>
+    <use href="#bank" transform="translate(216 472) scale(.986 1)"/>
+    <use href="#bank" transform="translate(364 473) scale(.96 1)"/>
+    <path d="M509 474h137v180H509zm145 1h154v181H654zM808 461l4-199-41 32-1 165Z"/>
+    <path d="m811 263-39 32v163h35Z" fill="url(#shade)"/>
+    <use href="#knob" x="578" y="493"/><use href="#knob" x="730" y="494"/>
+    <g transform="skewY(.38)">
+      <use href="#foot" x="96" y="674"/><use href="#foot" x="239" y="674"/>
+      <use href="#foot" x="383" y="674"/><use href="#foot" x="526" y="674"/>
+      <use href="#foot" x="672" y="674"/><use href="#foot" x="825" y="674"/>
+      <use href="#foot" x="970" y="674"/>
+    </g>
+    <!-- Trouba a vysoká skříň -->
+    <path d="M962 263l-9 398M811 351l295 2M957 499H807v159m1-78 147 1"/>
+    <path d="M812 355h147l-2 140H810Z" fill="url(#shade)"/>
+    <path d="M819 392h130v87H819zM819 381h131v7H819z" fill="#e6f0ff"/>
+    <path d="M839 402l-12 14m27-14-27 31m13-4-10 12m-3 45h108" stroke-width="1.8"/>
+    <use href="#knob" x="887" y="334"/><use href="#knob" x="1037" y="335"/>
+    <use href="#knob" x="978" y="440"/><use href="#knob" x="883" y="517"/><use href="#knob" x="881" y="599"/>
+    <path d="M0 690l40-16m1056-11 104 49M4 691l1197 16" stroke-width="2"/>
+    <path d="M0 691l1200 19v192H0Z" fill="url(#floor)" opacity=".23"/>
+    <!-- Pomocné čáry bez smyšlených rozměrů -->
+    <g stroke-width="1.8">
+      <path d="M37 693v88m175-110v125m149-115v101m144-102v107m148-114v104m153-97v111m146-120v109m145-90v99M10 751h1135"/>
+      <path d="M26 762l22-22m153 22 22-22m127 22 22-22m122 22 22-22m126 22 22-22m131 22 22-22m124 22 22-22m123 22 22-22" stroke-width="4"/>
+      <path d="M-10 454h354m-222-83 207-1m-180 25-2-279m116 7 3 273M332 194h341m-308-40v300m-92 205 870 4m-35-446-2 485" stroke-dasharray="17 6 3 6" opacity=".6"/>
+    </g>
+  </g>
+</svg>

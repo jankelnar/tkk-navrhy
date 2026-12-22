@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Návrhy nového webu – Truhlářství TKK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --papir: #ffffff;
+    --tuha: #1d1d1b;
+    --sediva: #5f5e5a;
+    --linka: #dddcd6;
+    --tuzka: #3f4a74;
+    --podklad: #f3f2ee;
+    --s: clamp(1rem, .6rem + 1.6vw, 1.75rem);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--papir); color: var(--tuha); font: 400 1.0625rem/1.6 "Source Sans 3", system-ui, sans-serif; }
+  a { color: inherit; text-underline-offset: .18em; }
+  :focus-visible { outline: 3px solid var(--tuzka); outline-offset: 3px; }
+  .obal { max-width: 72rem; margin: 0 auto; padding: 0 max(1.25rem, 4vw); }
+
+  .dopis { padding: clamp(2.5rem, 6vw, 5rem) 0 clamp(2rem, 4vw, 3rem); max-width: 40rem; }
+  .dopis h1 { font-size: clamp(2rem, 1.3rem + 2.6vw, 3.25rem); line-height: 1.08; letter-spacing: -.01em; margin: 0 0 1.5rem; font-weight: 700; }
+  .dopis p { margin: 0 0 1rem; }
+  .dopis ul { margin: .25rem 0 0; padding-left: 1.2rem; }
+  .dopis li { margin-bottom: .35rem; }
+  .rucne { font-family: Caveat, "Segoe Print", cursive; color: var(--tuzka); font-weight: 600; font-size: 1.55rem; line-height: 1.15; }
+  .dopis .rucne { margin-top: 1.5rem; }
+
+  .navrh { border-top: 1px solid var(--linka); padding: clamp(2.5rem, 5vw, 4rem) 0; }
+  .navrh__hlava { display: flex; align-items: baseline; gap: .9rem; margin-bottom: 1.25rem; }
+  .navrh__cislo { font-family: Caveat, cursive; font-size: 3rem; line-height: .8; color: var(--tuzka); font-weight: 600; }
+  .navrh h2 { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.125rem); line-height: 1.15; margin: 0; }
+
+  .nahledy { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 13.5rem); gap: var(--s); align-items: end; margin-bottom: 1.5rem; }
+  .nahledy a { display: block; border-radius: 6px; overflow: hidden; border: 1px solid var(--linka); background: var(--podklad); }
+  .nahledy a.mobil { border-radius: 18px; border: 6px solid var(--tuha); }
+  .nahledy img { display: block; width: 100%; height: auto; }
+  .nahledy a:hover { border-color: var(--tuzka); }
+  .nahledy a.mobil:hover { border-color: var(--tuzka); }
+
+  .navrh__text { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: .5rem var(--s); }
+  .navrh__text p { margin: 0 0 1rem; max-width: 38rem; }
+  .navrh__text .rucne { transform: rotate(-1.2deg); transform-origin: left top; margin: 0 0 1rem; max-width: 22rem; }
+  .stranky { list-style: none; margin: 0 0 1.5rem; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; font-weight: 600; }
+
+
+  .zaver { border-top: 1px solid var(--linka); padding: clamp(2.5rem, 5vw, 4rem) 0 5rem; }
+  .zaver p { max-width: 40rem; margin: 0; }
+  .zaver h2 { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.125rem); margin: 0 0 1rem; }
+  .zaver > .obal > p { max-width: 40rem; }
+
+  @media (max-width: 760px) {
+    .nahledy { grid-template-columns: minmax(0, 1fr) minmax(0, 7.5rem); gap: .75rem; }
+    .nahledy a.mobil { border-width: 4px; border-radius: 12px; }
+    .navrh__text { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="obal">
+    <section class="dopis">
+      <h1>Návrhy nového webu pro Truhlářství&nbsp;TKK</h1>
+      <p>Ahoj, posílám slíbené návrhy. Je jich pět a každý jde trochu jinou cestou, od klidného a knižního po hodně současný. Nejde o to vybrat hotový web. Potřebuju od tebe hlavně směr: co ti sedí, co vůbec ne a co by sis vzal z kterého návrhu. Kombinovat se dá cokoli.</p>
+      <p>Všechny návrhy se dají proklikat, takže je zkus i v telefonu. Tam se na web podívá většina lidí. Fotky a texty jsem vzal z tvého současného webu a jen je trochu učesal. Formuláře zatím nic neposílají a některé odkazy vedou na ukázkovou stránku.</p>
+      <p>Při prohlížení se zkus zaměřit na tohle:</p>
+      <ul>
+        <li>Pozná člověk během pár vteřin, co děláte? Nábytek, okna i kostely?</li>
+        <li>Sedí to k vaší dílně? Barvy, písmo, celkový dojem.</li>
+        <li>Jak se to čte v telefonu a jak snadno se dá zavolat nebo poptat.</li>
+      </ul>
+      <p class="rucne">Klikni na obrázek a návrh se otevře.</p>
+    </section>
+  </div>
+
+  <div id="navrhy"></div>
+
+  <section class="zaver" aria-labelledby="celkove">
+    <div class="obal">
+      <h2 id="celkove">Co ti přijde nejlepší?</h2>
+      <p>Až to projdeš, napiš mi nebo zavolej, který návrh ti sedí nejvíc. Klidně i to, co by sis vzal z jiného, nebo co se ti nelíbí vůbec. Podle toho pak dotáhnu jeden směr do konce.</p>
+    </div>
+  </section>
+</main>
+
+<template id="sablona">
+  <section class="navrh">
+    <div class="obal">
+      <div class="navrh__hlava"><span class="navrh__cislo" aria-hidden="true"></span><h2></h2></div>
+      <div class="nahledy">
+        <a class="pc"><img width="1440" height="900" loading="lazy" alt=""></a>
+        <a class="mobil"><img width="390" height="844" loading="lazy" alt=""></a>
+      </div>
+      <div class="navrh__text">
+        <div><p class="popis"></p><ul class="stranky"></ul></div>
+        <p class="rucne"></p>
+</div>
+    </div>
+  </section>
+</template>
+
+<script>
+  const NAVRHY = [
+    { slug: 'kniha', nazev: 'Kniha zakázek',
+      popis: 'Klidný a trochu knižní. Teplý papírový podklad, jedno písmo s patkami a zelená podle opravených dveří kostela sv. Rodiny. Zakázky jsou zapsané jako v knize zakázek: místo, rok, dřevo a co se dělalo. Hned na úvodu je kuchyň, kaple a pokoj v podkroví vedle sebe, aby bylo jasné, že děláte obojí.',
+      poznamka: 'Tenhle je nejdotaženější. Každá z 18 zakázek má svou vlastní stránku.',
+      stranky: [['index.html', 'Úvod'], ['zakazky.html', 'Zakázky'], ['zakazka.html', 'Dveře kostela'], ['z-lomecka-kaple.html', 'Kaple v Lomci'], ['sluzba-okna.html', 'Historická okna']] },
+    { slug: 'okno', nazev: 'Okno',
+      popis: 'Světlý a současný. Úvod tvoří nakreslené zelené okno s parapetem a v jeho tabulkách je šest zakázek, od kaple po podkrovní pokoj. Úzké moderní písmo nese informace, knižní písmo je jen tam, kde mluvíš ty.',
+      poznamka: 'Na počítači najeď myší na tabulky okna. Ukážou, o jakou zakázku jde.',
+      stranky: [['index.html', 'Úvod'], ['zakazky.html', 'Zakázky'], ['zakazka.html', 'Dubové dveře'], ['sluzba-okna.html', 'Historická okna']] },
+    { slug: 'rybina', nazev: 'Na rybinu',
+      popis: 'Nejvíc „dnešní“ ze všech. Bílá, výrazná modrá a velké bezpatkové písmo. Na úvodu do sebe zapadají dvě fotky, kuchyň a kaple, jako spoj na rybinu.',
+      poznamka: 'Všimni si spoje mezi fotkami na úvodu.',
+      stranky: [['index.html', 'Úvod'], ['zakazky.html', 'Zakázky'], ['zakazka.html', 'Kaple v Lomci'], ['sluzba-okna.html', 'Historická okna']] },
+    { slug: 'nacrt', nazev: 'Od náčrtu po montáž',
+      popis: 'Stejný základ jako trojka, ale na úvodu je posuvník. Vlevo je modrá kresba kuchyně, vpravo hotová kuchyň, a tahem se porovná náčrt se skutečností.',
+      poznamka: 'Zkus posuvník. Kresba je zatím jen ilustrace, s tvým skutečným výkresem by to bylo úplně jiné.',
+      stranky: [['index.html', 'Úvod'], ['zakazky.html', 'Zakázky'], ['zakazka.html', 'Kaple v Lomci'], ['sluzba-okna.html', 'Historická okna']] },
+    { slug: 'oblouk', nazev: 'Oblouk',
+      popis: 'Měkčí a slavnostnější. Tmavě zelená, nadpisy písmem s patkami a fotky v obloucích, jako by to byly vstupy do domu. Tři obory jsou vedle sebe hned na úvodu.',
+      poznamka: 'Oblouky jsou nejvýraznější na úvodu a na mobilu.',
+      stranky: [['index.html', 'Úvod'], ['zakazky.html', 'Zakázky'], ['zakazka.html', 'Kaple v Lomci'], ['sluzba-okna.html', 'Historická okna']] },
+  ];
+
+  const kam = document.getElementById('navrhy'), sablona = document.getElementById('sablona');
+  NAVRHY.forEach((n, i) => {
+    const s = sablona.content.cloneNode(true), c = i + 1;
+    s.querySelector('section').setAttribute('aria-labelledby', 'n-' + n.slug);
+    s.querySelector('.navrh__cislo').textContent = c;
+    const h = s.querySelector('h2'); h.id = 'n-' + n.slug; h.textContent = 'Návrh ' + c + ': ' + n.nazev;
+    const [pc, mob] = s.querySelectorAll('.nahledy a');
+    pc.href = mob.href = n.slug + '/index.html';
+    pc.querySelector('img').src = 'nahledy/' + n.slug + '-d.jpg';
+    pc.querySelector('img').alt = 'Návrh ' + c + ', úvodní stránka na počítači';
+    mob.querySelector('img').src = 'nahledy/' + n.slug + '-m.jpg';
+    mob.querySelector('img').alt = 'Návrh ' + c + ', úvodní stránka v telefonu';
+    if (i === 0) s.querySelectorAll('.nahledy img').forEach(img => img.loading = 'eager');
+    s.querySelector('.popis').textContent = n.popis;
+    s.querySelector('.navrh__text .rucne').textContent = n.poznamka;
+    const ul = s.querySelector('.stranky');
+    n.stranky.forEach(([soubor, text]) => { const li = document.createElement('li'), a = document.createElement('a'); a.href = n.slug + '/' + soubor; a.textContent = text; li.append(a); ul.append(li); });
+    kam.append(s);
+  });
+
+</script>
+</body>
+</html>

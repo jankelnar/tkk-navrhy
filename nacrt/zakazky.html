@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zakázky | Truhlářství TKK</title>
+  <meta name="description" content="Projděte si zakázky z naší dílny podle oboru, od moderních kuchyní po opravy historických dveří.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="web.js" defer></script>
+<style>
+.ukazka-lista,.ukazka-lista *{all:unset;box-sizing:border-box}
+.ukazka-lista{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;align-items:center;justify-content:space-between;
+ padding:.5rem max(1rem,4vw);background:#1d1d1b;color:#e9e8e4;font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+.ukazka-lista a{color:#fff;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;font-weight:600}
+.ukazka-lista a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="ukazka-lista" role="note"><a href="../index.html">Zpět na přehled návrhů</a><span>Návrh 4: Od náčrtu po montáž. Ukázka, formuláře nic neodesílají.</span></div>
+  <a href="#obsah" class="skip">Přeskočit na obsah</a>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="index.html" aria-label="Truhlářství TKK, úvod">
+        Truhlářství
+        <svg viewBox="0 0 116 38" aria-hidden="true" fill="currentColor"><path d="M0 0h36v11H24.5v27h-13V11H0zM39 0h13v15L63 0h15L63.5 18 78 38H62L52 22v16H39zM79 0h13v15l11-15h13l-13 18 13 20h-14L92 22v16H79z"/></svg>
+      </a>
+      <button class="menu" aria-expanded="false" aria-controls="navigace" aria-label="Menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg></button>
+      <nav id="navigace" aria-label="Hlavní">
+        <a href="zakazky.html" aria-current="page">Zakázky</a>
+        <details>
+          <summary>Služby <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+          <div class="submenu">
+            <a href="zakazky.html#interiery">Nábytek a interiéry</a>
+            <a href="sluzba-okna.html">Historická okna a dveře</a>
+            <a href="zakazky.html#pamatky">Památky a kostely</a>
+          </div>
+        </details>
+        <a href="index.html#postup">Jak pracujeme</a>
+        <a href="index.html#o-nas">O nás</a>
+        <a class="mobile" href="zakazky.html#aktuality">Aktuality</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <a class="phone" href="tel:+420777110247"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3H4Q2 3 2.5 6C4 15 9 20 18 21.5Q21 22 21 20v-3q0-1-1-1.4l-4-1.4q-1-.3-1.6.4l-1.6 1.6a16 16 0 0 1-5-5l1.6-1.6q.7-.7.4-1.6l-1.4-4Q8 3 7 3Z"/></svg>+420 777 110 247</a>
+      <button class="btn ask">Poptat <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+    </div>
+  </header>
+  <main id="obsah" class="wrap">
+    <div class="catalog">
+      <h1>Zakázky</h1>
+      <div class="filters" aria-label="Výběr oboru" role="group">
+      <a href="#vse">Vše</a>
+      <a href="#interiery">Nábytek a interiéry</a>
+      <a href="#kuchyne">Kuchyně</a>
+      <a href="#okna">Okna</a>
+      <a href="#dvere">Dveře</a>
+      <a href="#pamatky">Památky a kostely</a>
+      <a href="#opravy">Restaurování</a>
+      </div>
+      <p class="sr" role="status"></p>
+      <div class="works">
+      <a class="work" data-category="kuchyne interiery" data-date="20260120" data-published="20. 01. 2026" href="zakazka.html?projekt=kuchyne-s-medi">
+        <img src="../foto/kuchyne-s-medi/obrazek-03-12-2024-v-16-16.jpeg" width="1200" height="965" fetchpriority="high" alt="Tyrkysová kuchyně s měděným obkladem">
+        <h2>Kuchyně s mědí</h2>
+        <span>Nová výroba, dub a překližka</span>
+      </a>
+      <a class="work" data-category="pamatky interiery" data-date="20200531" data-published="31. 05. 2020" href="zakazka.html">
+        <img src="../foto/lomecka-kaple/img-2559.jpeg" width="1200" height="900" loading="lazy" alt="Kaple v Lomci s oltářem pod oknem a jasanovým nábytkem">
+        <h2>Lomecká kaple</h2>
+        <span>Návrh a výroba, jasan</span>
+      </a>
+      <a class="work" data-category="kuchyne interiery" data-date="20231010" data-published="10. 10. 2023" href="zakazka.html?projekt=kuchyne-v-novohradskych-horach">
+        <img src="../foto/kuchyne-v-novohradskych-horach/e9f997e6-fb0a-408e-b0da-8960d5cbc7f7.jpeg" width="1200" height="902" loading="lazy" alt="Kuchyň s dřevěnými zásuvkami a porcelánovými úchytkami">
+        <h2>Kuchyně v Novohradských horách</h2>
+        <span>Nová výroba</span>
+      </a>
+      <a class="work" data-category="dvere pamatky" data-date="20260512" data-published="12. 05. 2026" href="zakazka.html?projekt=replika-baroknich-vrat-a-dveri">
+        <img src="../foto/replika-baroknich-vrat-a-dveri/img-5656.jpeg" width="1200" height="904" loading="lazy" alt="Žlutá vrata s červeným členěním a dvojicí bočních dveří">
+        <h2>Replika barokních vrat a dveří</h2>
+        <span>Replika, modřín a termowood</span>
+      </a>
+      <a class="work" data-category="interiery" data-date="20230311" data-published="11. 03. 2023" href="zakazka.html?projekt=pokoj-ktery-neni-detsky">
+        <img src="../foto/pokoj-ktery-neni-detsky/2bec6761-6896-44a2-a7d1-c4503feb43bb.jpeg" width="1200" height="902" loading="lazy" alt="Psací stůl s navazujícími policemi pod střešními okny">
+        <h2>Pokoj, který není dětský</h2>
+        <span>Nová výroba</span>
+      </a>
+      <a class="work" data-category="dvere" data-date="20141004" data-published="04. 10. 2014" href="zakazka.html?projekt=dubove-vchodove-dvere">
+        <img src="../foto/dubove-vchodove-dvere/img-0373cw.jpg" width="810" height="1200" loading="lazy" alt="Dubové dveře s nadsvětlíkem v cihlové fasádě">
+        <h2>Dubové vchodové dveře</h2>
+        <span>Replika, dub</span>
+      </a>
+      <a class="work" data-category="interiery pamatky" data-date="20240801" data-published="01. 08. 2024" href="zakazka.html?projekt=lomecke-pokoje">
+        <img src="../foto/lovecke-pokoje/448967385-944300551040104-6269348192729064931-n.jpeg" width="1200" height="900" loading="lazy" alt="Postele podél stěny s oknem">
+        <h2>Lomecké pokoje</h2>
+        <span>Nová výroba, buk</span>
+      </a>
+      <a class="work" data-category="okna" data-date="20240829" data-published="29. 08. 2024" href="zakazka.html?projekt=okna-na-chalupu">
+        <img src="../foto/okna-na-chalupu/67394fbe-d701-4768-8553-d9c2d1abf7d7.jpeg" width="902" height="1200" loading="lazy" alt="Modřínový rám se šesti tabulkami">
+        <h2>Okna na chalupu</h2>
+        <span>Nová výroba, modřín</span>
+      </a>
+      <a class="work" data-category="pamatky interiery" data-date="20230910" data-published="10. 09. 2023" href="zakazka.html?projekt=nabytek-podle-dusana-jurkovice">
+        <img src="../foto/nabytek-podle-dusana-jurkovice/daf2e29e-f34d-4d28-a5d9-fe4ef1caf0b4.jpeg" width="1200" height="921" loading="lazy" alt="Zelené židle se zdobenými opěradly">
+        <h2>Nábytek podle Dušana Jurkoviče</h2>
+        <span>Výroba podle plánů</span>
+      </a>
+      <a class="work" data-category="okna opravy" data-date="20190905" data-published="05. 09. 2019" href="zakazka.html?projekt=repase-oken">
+        <img src="../foto/repase-oken/img-1720.jpg" width="1200" height="847" loading="lazy" alt="Opravená zelená okna">
+        <h2>Repase oken</h2>
+        <span>Oprava</span>
+      </a>
+      <a class="work" data-category="interiery" data-date="20260223" data-published="23. 02. 2026" href="zakazka.html?projekt=oblozeni-krbu">
+        <img src="../foto/oblozeni-krbu/obrazek-03-12-2024-v-16-19-2.jpeg" width="1200" height="938" loading="lazy" alt="Krb obložený starými dubovými trámy">
+        <h2>Obložení krbu</h2>
+        <span>Nová výroba, dub</span>
+      </a>
+      <a class="work" data-category="dvere pamatky opravy" data-date="20140928" data-published="28. 09. 2014" href="zakazka.html?projekt=dvere-podle-pleskota">
+        <img src="../foto/dvere-podle-pleskota/img-0445cw.jpg" width="1056" height="1200" loading="lazy" alt="Kyvné dveře s barevnými vitrážemi">
+        <h2>Dveře podle Pleskota</h2>
+        <span>Oprava</span>
+      </a>
+      <a class="work" data-category="interiery pamatky opravy" data-date="20230731" data-published="31. 07. 2023" href="zakazka.html?projekt=ubytovani-v-klastere">
+        <img src="../foto/ubytovani-v-klastere/img-3343.jpeg" width="1200" height="900" loading="lazy" alt="Pokoj se zelenou skříňkou a šedou postelí">
+        <h2>Ubytování v klášteře</h2>
+        <span>Oprava nábytku, dubové police</span>
+      </a>
+      <a class="work" data-category="interiery" data-date="20191020" data-published="20. 10. 2019" href="zakazka.html?projekt=stoly-pro-vystavu">
+        <img src="../foto/stoly-pro-vystavu/img-2348-1.jpg" width="900" height="1200" loading="lazy" alt="Dlouhý stůl s modely na výstavě Archive">
+        <h2>Stoly pro výstavu</h2>
+        <span>Nová výroba, borovice</span>
+      </a>
+      <a class="work" data-category="pamatky" data-date="20140630" data-published="30. 06. 2014" href="zakazka.html?projekt=zpovednice">
+        <img src="../foto/zpovednice/img-2823cw.jpg" width="901" height="1200" loading="lazy" alt="Nová zpovědnice ze smrkového masivu">
+        <h2>Zpovědnice</h2>
+        <span>Nová výroba, smrk</span>
+      </a>
+      <a class="work" data-category="dvere opravy" data-date="20161022" data-published="22. 10. 2016" href="zakazka.html?projekt=oprava-dveri">
+        <img src="../foto/oprava-dveri/img-0186.jpg" width="900" height="1200" loading="lazy" alt="Opravená secesní klika">
+        <h2>Oprava historických dveří</h2>
+        <span>Oprava</span>
+      </a>
+      <a class="work" data-category="opravy interiery" data-date="20170509" data-published="09. 05. 2017" href="zakazka.html?projekt=ze-stareho-nove">
+        <img src="../foto/ze-stareho-nove/img-0658.jpg" width="1200" height="900" loading="lazy" alt="Kulatý stolek a dvě křesílka s modrými sedáky">
+        <h2>Stolek a buková křesílka</h2>
+        <span>Oprava, buk a ořechová dýha</span>
+      </a>
+      <a class="work" data-category="okna" data-date="20130105" data-published="05. 01. 2013" href="zakazka.html?projekt=spaletova-okna">
+        <img src="../foto/spaletova-okna/repliky-spaletova-ona_0.jpg" width="1200" height="1210" loading="lazy" alt="Špaletové okno se světlou lazurou">
+        <h2>Špaletová okna</h2>
+        <span>Replika</span>
+      </a>
+      </div>
+    </div>
+  </main>
+  <footer id="kontakt">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <h2>Ozvěte se nám</h2>
+          <a class="phone" href="tel:+420777110247"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3H4Q2 3 2.5 6C4 15 9 20 18 21.5Q21 22 21 20v-3q0-1-1-1.4l-4-1.4q-1-.3-1.6.4l-1.6 1.6a16 16 0 0 1-5-5l1.6-1.6q.7-.7.4-1.6l-1.4-4Q8 3 7 3Z"/></svg>+420 777 110 247</a>
+          <a class="mail" href="mailto:truhlarstvitkk@gmail.com">truhlarstvitkk@gmail.com</a>
+        </div>
+        <div>
+          <h3>Naše dílna</h3>
+          <address>Jeronýmova 45/18<br>370 01 České Budějovice</address>
+          <p>Po–pá 8–16</p>
+          <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Jeron%C3%BDmova+45%2F18+%C4%8Cesk%C3%A9+Bud%C4%9Bjovice">Zobrazit na mapě <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </div>
+        <div class="links">
+          <a href="zakazky.html">Zakázky</a>
+          <a href="index.html#sluzby">Služby</a>
+          <a href="index.html#postup">Jak pracujeme</a>
+          <a href="index.html#o-nas">O nás</a>
+          <a href="zakazky.html#aktuality">Aktuality</a>
+        </div>
+        <button class="btn ask">Poptat <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+      </div>
+      <div class="imprint"><a class="logo" href="index.html" aria-label="Truhlářství TKK, úvod">
+        Truhlářství
+        <svg viewBox="0 0 116 38" aria-hidden="true" fill="currentColor"><path d="M0 0h36v11H24.5v27h-13V11H0zM39 0h13v15L63 0h15L63.5 18 78 38H62L52 22v16H39zM79 0h13v15l11-15h13l-13 18 13 20h-14L92 22v16H79z"/></svg>
+      </a><span>TKK spol. s r.o.<br>IČO 26084252</span><a href="#obsah">Nahoru ↑</a></div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="form-title">
+    <form method="dialog">
+      <button class="close" type="button" aria-label="Zavřít"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16M4 20 20 4"/></svg></button>
+      <h2 id="form-title">Poptávka</h2>
+      <p class="notice">Prototyp. Údaje ani fotku nikam neodesíláme.</p>
+      <label>Co pro vás můžeme udělat?<textarea rows="4" required></textarea></label>
+      <label>Telefon nebo e-mail<input required></label>
+      <label>Fotka (nepovinná)<input type="file" accept="image/*"></label>
+      <button class="btn">Vyzkoušet odeslání</button>
+    </form>
+    <div hidden>
+      <h2>Zkouška proběhla</h2>
+      <p>Poptávku jsme neodeslali. Pokud se chcete domluvit na zakázce, zavolejte nám.</p>
+      <a class="phone" href="tel:+420777110247"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3H4Q2 3 2.5 6C4 15 9 20 18 21.5Q21 22 21 20v-3q0-1-1-1.4l-4-1.4q-1-.3-1.6.4l-1.6 1.6a16 16 0 0 1-5-5l1.6-1.6q.7-.7.4-1.6l-1.4-4Q8 3 7 3Z"/></svg>+420 777 110 247</a>
+      <button class="btn close-result">Zavřít</button>
+    </div>
+  </dialog>
+</body>
+</html>

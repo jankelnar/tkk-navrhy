@@ -1,0 +1,134 @@
+@import url("zaklad.css") layer(zaklad);
+
+:root {
+  --ink: #172139;
+  --paper: #fff;
+  --blue: #183ec1;
+  --graphite: #45546b;
+  --tint: #dfebff;
+  --radius: 3px;
+}
+.logo { color: var(--blue) }
+.btn, .filters a { border-radius: 6px }
+h1, h2 { font-weight: 690 }
+.draft {
+  margin-top: clamp(2.5rem,4.2vw,4.25rem);
+  display: grid;
+  grid-template-columns: 39% 57%;
+  align-items: center;
+  justify-content: space-between;
+}
+.draft > div { padding-bottom: 2rem }
+.locality {
+  display: flex;
+  gap: .8rem;
+  align-items: center;
+  color: var(--blue);
+  font-weight: 630;
+  font-size: 1rem;
+  margin-bottom: 1.65rem;
+}
+.draft h1 { font-size: min(6.42vw, 6.1rem); line-height: 1; letter-spacing: -.062em }
+.draft p { font-size: clamp(1.13rem, 1.45vw, 1.35rem); margin-top: 1.6rem; line-height: 1.48; max-width: 39ch }
+.draft figcaption, .repair figcaption {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .7rem;
+  font-weight: 540;
+  font-size: .99rem;
+}
+.draft figcaption a { display: flex; align-items: center; gap: .45em; color: var(--blue); font-weight: 640 }
+.draft figcaption a span { margin-left: -.2em }
+.draft figcaption a:hover { text-decoration: underline; text-underline-offset: .22em }
+.draft figcaption .icon { width: 1em }
+
+
+.compare {
+  --handle: clamp(44px, 4vw, 60px);
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1200/902;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--tint);
+}
+.compare:focus-within { outline: 3px solid var(--blue); outline-offset: 4px }
+.compare img { position: absolute; inset: 0; height: 100%; max-height: none; object-fit: cover }
+.compare img:nth-child(2) { clip-path: inset(0 calc(100% - var(--cut)) 0 0) }
+.compare input {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  touch-action: pan-y;
+  appearance: none;
+}
+.compare input::-webkit-slider-thumb { appearance: none; width: 2px; height: 100% }
+.compare input::-moz-range-thumb { width: 2px; height: 100% }
+.divider {
+  position: absolute;
+  inset: 0;
+  background: var(--blue);
+  left: var(--cut);
+  width: 3px;
+  transform: translateX(-50%);
+}
+.divider svg {
+  background: var(--blue);
+  color: white;
+  padding: calc(var(--handle) * .19);
+  border-radius: 50%;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%,-50%);
+  width: var(--handle);
+  height: var(--handle);
+}
+.repair .compare { aspect-ratio: 1200/847 }
+.repair .compare img:nth-child(2) { transform: scale(1.12); transform-origin: 25% 52%; clip-path: none }
+.repair .compare img:first-child { z-index: 1; clip-path: inset(0 0 0 var(--cut)) }
+.repair :is(.divider, input) { z-index: 2 }
+.selection { margin-top: clamp(4rem,5.5vw,5.5rem) }
+.service h3 { text-decoration: none }
+.service:hover h3 { text-decoration: underline }
+.steps li::before { border-radius: 3px }
+.gallery-heading { margin-top: var(--space); font-size: clamp(1.9rem, 3vw, 3rem) }
+.gallery-heading:not(:has(+ .gallery img)) { display: none }
+.gallery { margin-top: 1.75rem }
+@media (min-width: 951px) {
+  .catalog {
+    display: grid;
+    grid-template-columns: minmax(210px,22%) 1fr;
+    column-gap: 4%;
+    align-items: start;
+  }
+  .catalog h1 { grid-column: 1 / -1; margin-bottom: 3.5rem }
+  .filters { margin: 0; flex-direction: column; position: sticky; top: 1.25rem; gap: .25rem }
+  .filters a { border: 0; font-size: clamp(1rem, 1.4vw, 1.32rem); padding: .6em .8em; letter-spacing: -.04em }
+  .filters a:hover:not([aria-current]) { background: var(--tint) }
+  .catalog .works { margin-top: 0; grid-template-columns: 1fr 1fr }
+  .project dl { display: grid; grid-template-columns: 1fr 1fr; gap: 1.35rem }
+  .project .enlarge { position: sticky; top: 2rem }
+}
+@media (max-width: 1023px) {
+  .locality { font-size: .87rem; gap: .55rem; margin-bottom: 1rem }
+  .locality svg { width: 46px }
+  .draft p { font-size: 1.04rem; margin-top: 1.25rem }
+  .draft figcaption, .repair figcaption { font-size: .9rem }
+  .draft figcaption a span { display: none }
+}
+@media (max-width: 719px) {
+  .draft { display: block; margin-top: 1.2rem }
+  .draft > div { padding-bottom: 1.75rem }
+  .draft h1 { font-size: min(15vw,5.2rem) }
+  .draft p { font-size: 1.075rem; margin-top: 1.1rem; max-width: 49ch }
+  .locality { font-size: .93rem }
+  .draft figcaption, .repair figcaption { margin-top: .55rem }
+  .selection { margin-top: 3.25rem }
+}
