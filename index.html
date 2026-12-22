@@ -28,9 +28,7 @@
   .dopis { padding: clamp(2.5rem, 6vw, 5rem) 0 clamp(2rem, 4vw, 3rem); max-width: 40rem; }
   .dopis h1 { font-size: clamp(2rem, 1.3rem + 2.6vw, 3.25rem); line-height: 1.08; letter-spacing: -.01em; margin: 0 0 1.5rem; font-weight: 700; }
   .dopis p { margin: 0 0 1rem; }
-  .dopis ul { margin: .25rem 0 0; padding-left: 1.2rem; }
-  .dopis li { margin-bottom: .35rem; }
-  .rucne { font-family: Caveat, "Segoe Print", cursive; color: var(--tuzka); font-weight: 600; font-size: 1.55rem; line-height: 1.15; }
+    .rucne { font-family: Caveat, "Segoe Print", cursive; color: var(--tuzka); font-weight: 600; font-size: 1.55rem; line-height: 1.15; }
   .dopis .rucne { margin-top: 1.5rem; }
 
   .navrh { border-top: 1px solid var(--linka); padding: clamp(2.5rem, 5vw, 4rem) 0; }
@@ -51,10 +49,6 @@
   .stranky { list-style: none; margin: 0 0 1.5rem; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; font-weight: 600; }
 
 
-  .zaver { border-top: 1px solid var(--linka); padding: clamp(2.5rem, 5vw, 4rem) 0 5rem; }
-  .zaver p { max-width: 40rem; margin: 0; }
-  .zaver h2 { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.125rem); margin: 0 0 1rem; }
-  .zaver > .obal > p { max-width: 40rem; }
 
   @media (max-width: 760px) {
     .nahledy { grid-template-columns: minmax(0, 1fr) minmax(0, 7.5rem); gap: .75rem; }
@@ -68,26 +62,14 @@
   <div class="obal">
     <section class="dopis">
       <h1>Návrhy nového webu pro Truhlářství&nbsp;TKK</h1>
-      <p>Ahoj, posílám slíbené návrhy. Je jich pět a každý jde trochu jinou cestou, od klidného a knižního po hodně současný. Nejde o to vybrat hotový web. Potřebuju od tebe hlavně směr: co ti sedí, co vůbec ne a co by sis vzal z kterého návrhu. Kombinovat se dá cokoli.</p>
-      <p>Všechny návrhy se dají proklikat, takže je zkus i v telefonu. Tam se na web podívá většina lidí. Fotky a texty jsem vzal z tvého současného webu a jen je trochu učesal. Formuláře zatím nic neposílají a některé odkazy vedou na ukázkovou stránku.</p>
-      <p>Při prohlížení se zkus zaměřit na tohle:</p>
-      <ul>
-        <li>Pozná člověk během pár vteřin, co děláte? Nábytek, okna i kostely?</li>
-        <li>Sedí to k vaší dílně? Barvy, písmo, celkový dojem.</li>
-        <li>Jak se to čte v telefonu a jak snadno se dá zavolat nebo poptat.</li>
-      </ul>
+      <p>Pět návrhů, každý jde trochu jinou cestou. Všechny se dají proklikat na počítači i v telefonu. Fotky a texty jsou ze současného webu, formuláře zatím nic neodesílají.</p>
       <p class="rucne">Klikni na obrázek a návrh se otevře.</p>
     </section>
   </div>
 
   <div id="navrhy"></div>
+  <div class="obal" style="border-top:1px solid var(--linka);padding:2rem 0 4rem"></div>
 
-  <section class="zaver" aria-labelledby="celkove">
-    <div class="obal">
-      <h2 id="celkove">Co ti přijde nejlepší?</h2>
-      <p>Až to projdeš, napiš mi nebo zavolej, který návrh ti sedí nejvíc. Klidně i to, co by sis vzal z jiného, nebo co se ti nelíbí vůbec. Podle toho pak dotáhnu jeden směr do konce.</p>
-    </div>
-  </section>
 </main>
 
 <template id="sablona">
